@@ -2,7 +2,17 @@
 
 Modpack **RLCraft 2.9.3** (Minecraft 1.12.2, Forge 14.23.5.2860), exactement la version du serveur.
 
-## Installation automatique (recommandé)
+## Avec CurseForge (le plus simple)
+
+1. Ouvre l'application **CurseForge** sur ton PC.
+2. Clique sur ce lien : **https://www.curseforge.com/minecraft/modpacks/rlcraft/install/4612979**
+   La page dit « Installing... » et CurseForge installe tout seul RLCraft 2.9.3 avec tous les mods. Si ton navigateur demande d'ouvrir CurseForge, accepte.
+3. Mets au moins 6 Go de RAM : roue dentée en haut à droite > **Minecraft** > **Java Settings** > **Allocated Memory** sur 6144 Mo ou plus.
+4. Clique sur **Jouer**, puis **Multijoueur** > **Ajouter un serveur** > `dedication-radiation.tun.ply.gg`
+
+Si le lien ne lance rien : télécharge le zip officiel https://www.curseforge.com/api/v1/mods/285109/files/4612979/download, puis dans CurseForge > **Minecraft** > **Créer un profil personnalisé** (+) > **Importer** > choisis le zip.
+
+## Sans CurseForge : installeur automatique (launcher Minecraft officiel)
 
 1. Lance au moins une fois le **launcher Minecraft officiel** et connecte-toi.
 2. Télécharge **[Installer-RLCraft.bat](https://github.com/nini17800/rlcraft-modpack/releases/download/v2.9.3/Installer-RLCraft.bat)** et double-clique dessus.
@@ -11,13 +21,6 @@ Modpack **RLCraft 2.9.3** (Minecraft 1.12.2, Forge 14.23.5.2860), exactement la 
 4. Dans le launcher Minecraft, choisis le profil **RLCraft 2.9.3** et clique sur **Jouer**. Le serveur est déjà dans la liste **Multijoueur**.
 
 RLCraft s'installe dans un dossier à part (`%APPDATA%\.minecraft-rlcraft`) : tes autres mods et modpacks ne sont pas touchés. Le profil a déjà 6 Go de RAM. Si un téléchargement échoue, relance l'installeur : il reprend où il s'était arrêté.
-
-## Avec CurseForge
-
-1. Télécharge le zip officiel (ne le décompresse pas) : https://www.curseforge.com/api/v1/mods/285109/files/4612979/download
-2. CurseForge > **Minecraft** > **Créer un profil personnalisé** (+) > **Importer** > choisis le zip.
-3. Mets au moins 6 Go de RAM (roue dentée > **Minecraft** > **Java Settings**).
-4. Adresse du serveur : `dedication-radiation.tun.ply.gg`
 
 ## Infos
 
