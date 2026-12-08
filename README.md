@@ -2,7 +2,17 @@
 
 Modpack **RLCraft 2.9.3** (Minecraft 1.12.2, Forge 14.23.5.2860), exactement la version du serveur.
 
-## Avec CurseForge (le plus simple)
+## Avec CurseForge : le zip (le plus simple)
+
+1. Télécharge le zip (ne le décompresse pas) : **https://github.com/nini17800/rlcraft-modpack/releases/download/v2.9.3/RLCraft-2.9.3-Serveur.zip**
+2. Dans CurseForge : **Minecraft** > **Créer un profil personnalisé** (+ en haut à droite) > **Importer** > choisis `RLCraft-2.9.3-Serveur.zip`.
+3. CurseForge télécharge tout seul les 187 mods.
+4. Mets au moins 6 Go de RAM : roue dentée > **Minecraft** > **Java Settings** > **Allocated Memory** sur 6144 Mo ou plus.
+5. Clique sur **Jouer** : le serveur est déjà dans la liste **Multijoueur**.
+
+C'est le pack officiel RLCraft 2.9.3 avec l'adresse du serveur en plus. Les mods ne sont pas dans le zip, CurseForge les télécharge.
+
+## Avec CurseForge : sans zip
 
 1. Ouvre l'application **CurseForge** sur ton PC.
 2. Clique sur ce lien : **https://www.curseforge.com/minecraft/modpacks/rlcraft/install/4612979**
